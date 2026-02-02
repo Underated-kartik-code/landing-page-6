@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: #dadada;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main #center {
+  height: 80%;
+  width: 70%;
+  position: relative;
+}
+main #center .imgcontainer {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+main #center .imgcontainer #one {
+  height: 100%;
+}
+main #center #textarea {
+  position: absolute;
+}/*# sourceMappingURL=style.css.map */
